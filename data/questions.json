@@ -1,0 +1,361 @@
+{
+  "modules": [
+    {
+      "id": "m1",
+      "number": 1,
+      "title": "Організація середовища та Навігатор",
+      "shortTitle": "Навігатор",
+      "group": "core",
+      "maxWeight": 1.4,
+      "skills": [
+        {
+          "id": "m1_s1",
+          "text": "Робота з Навігатором: структура поверхів, збережені види (View Map) та їх параметри",
+          "cvLabel": "Налаштування структури поверхів та View Map в Archicad"
+        },
+        {
+          "id": "m1_s2",
+          "text": "Книга Макетів (Layout Book), Майстер-макети (Master Layouts), сітки розміщення креслень",
+          "cvLabel": "Організація Layout Book та Master Layouts"
+        },
+        {
+          "id": "m1_s3",
+          "text": "Набори Видавця (Publisher Sets): пакетний експорт у PDF, DWG та BIMx",
+          "cvLabel": "Пакетний експорт через Publisher Sets (PDF/DWG/BIMx)"
+        },
+        {
+          "id": "m1_s4",
+          "text": "Керування Шарами (Layers) та комбінаціями шарів, групи перетину шарів (Layer Intersection Groups)",
+          "cvLabel": "Організація системи шарів та Layer Intersection Groups"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m1_v1",
+          "question": "У якому вікні налаштовується збереження макета у простір Paper Space DWG із блоками?",
+          "options": [
+            "Параметри модельного виду (MVO)",
+            "Транслятор DXF/DWG",
+            "Менеджер атрибутів",
+            "Налаштування робочого середовища (Work Environment)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Правила перетворення шарів, шрифтів та простору Paper/Model Space задаються саме у Трансляторі DXF/DWG (меню Файл → Налаштування та параметри → Транслятори DXF-DWG)."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "title": "Конструктивне моделювання та пріоритети матеріалів",
+      "shortTitle": "Моделювання",
+      "group": "core",
+      "maxWeight": 1.4,
+      "skills": [
+        {
+          "id": "m2_s1",
+          "text": "Багатошарові конструкції (Composites) та Будівельні матеріали (Building Materials)",
+          "cvLabel": "Налаштування Composites та Building Materials"
+        },
+        {
+          "id": "m2_s2",
+          "text": "Пріоритетні перетини матеріалів та автоматичне очищення з'єднань у 2D/3D",
+          "cvLabel": "Пріоритети будівельних матеріалів та Clean Joints"
+        },
+        {
+          "id": "m2_s3",
+          "text": "Менеджер Складних профілів (Profile Manager): параметричні балки, колони та стіни з модифікаторами зсуву",
+          "cvLabel": "Складні профілі (Complex Profiles) з параметричними модифікаторами"
+        },
+        {
+          "id": "m2_s4",
+          "text": "Операції твердотільного моделювання (Solid Element Operations — SEO) та відсікання елементів (Trim to Roof/Shell)",
+          "cvLabel": "Solid Element Operations (SEO) та Trim to Roof/Shell"
+        },
+        {
+          "id": "m2_s5",
+          "text": "Спеціалізовані інструменти: Сходи (Stair Tool), Огородження (Railing), Навісна стіна (Curtain Wall), Морф (Morph)",
+          "cvLabel": "Stair Tool, Railing, Curtain Wall, Morph — спеціалізовані інструменти"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m2_v1",
+          "question": "Який стандартний порядок пріоритету перетину елементів з однаковим будівельним матеріалом (від вищого до нижчого)?",
+          "options": [
+            "Стіна > Колона > Балка > Перекриття > Морф > Дах",
+            "Морф > Колона > Балка > Перекриття > Стіна > Оболонка > Дах",
+            "Колона > Балка > Стіна > Перекриття > Морф > Дах",
+            "Усі елементи мають однаковий пріоритет незалежно від типу"
+          ],
+          "correctIndex": 1,
+          "explanation": "У Archicad пріоритет перетину однакових матеріалів жорстко визначений: Морф (найвищий) > Колона > Балка > Перекриття > Стіна > Оболонка > Дах (найнижчий). Це визначає, яка геометрія 'виграє' у стику."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "title": "Інформаційне моделювання (BIM Data & Properties)",
+      "shortTitle": "BIM Data",
+      "group": "core",
+      "maxWeight": 1.4,
+      "skills": [
+        {
+          "id": "m3_s1",
+          "text": "Система Класифікацій (Classification System): призначення класів елементам (Archicad / Uniclass / Omniclass)",
+          "cvLabel": "Система класифікацій (Uniclass / Omniclass) в Archicad"
+        },
+        {
+          "id": "m3_s2",
+          "text": "Менеджер Властивостей (Property Manager): створення власних параметрів та виразів (Formulas & Expressions)",
+          "cvLabel": "Property Manager: кастомні властивості та обчислювальні вирази"
+        },
+        {
+          "id": "m3_s3",
+          "text": "Прив'язка даних до IFC-властивостей (IFC Project Manager, типи сутностей Pset)",
+          "cvLabel": "Налаштування IFC Pset через Property Manager та IFC Project Manager"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m3_v1",
+          "question": "Де у Archicad налаштовується відповідність кастомних властивостей (Properties) конкретним IFC-наборам властивостей (Property Sets / Pset)?",
+          "options": [
+            "У вікні Параметрів елемента (Element Settings)",
+            "В Менеджері Властивостей (Property Manager) через вкладку IFC",
+            "У Перекладачі IFC (IFC Translator) → розділ Classification",
+            "У Менеджері Атрибутів (Attribute Manager)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Прив'язка кастомних Properties до IFC Pset відбувається в Property Manager (меню Опції → Менеджер Властивостей), де для кожної властивості є колонка IFC з вибором конкретного IFC Property Set та імені властивості."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "title": "Документування та автоматизація графіки",
+      "shortTitle": "Документування",
+      "group": "core",
+      "maxWeight": 1.4,
+      "skills": [
+        {
+          "id": "m4_s1",
+          "text": "Параметри Модельного Виду (Model View Options — MVO): керування ступенем деталізації конструкцій, отворів та MEP",
+          "cvLabel": "Налаштування Model View Options (MVO) для рівнів деталізації"
+        },
+        {
+          "id": "m4_s2",
+          "text": "Графічна заміна (Graphic Overrides): створення комбінацій та правил для аналізу та подачі креслень",
+          "cvLabel": "Graphic Overrides: кастомні правила аналізу та подачі"
+        },
+        {
+          "id": "m4_s3",
+          "text": "Фільтри реконструкції (Renovation Filters) та стадії проекту",
+          "cvLabel": "Renovation Filters та стадії будівельного проекту"
+        },
+        {
+          "id": "m4_s4",
+          "text": "Розмітка та анотації: авто-тексти, асоціативні винесення (Labels) та покажчики приміток (Keynotes)",
+          "cvLabel": "Авто-тексти, Labels та Keynotes в Archicad"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m4_v1",
+          "question": "Яке джерело даних обирається у Graphic Override Rule для відображення елементів за рівнем LOD/деталізації?",
+          "options": [
+            "Значення властивості (Property) або класифікації (Classification)",
+            "Лише тип елемента (Element Type) та шар (Layer)",
+            "Масштаб виду та тип виду (Floor Plan / Section)",
+            "Розмір файлу моделі та кількість елементів"
+          ],
+          "correctIndex": 0,
+          "explanation": "Правила Graphic Override можуть спрацьовувати за значенням будь-якої Properties або Classification присвоєних елементу. Саме це дозволяє автоматично розфарбовувати елементи за LOD, функцією, статусом тощо."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "title": "Обчислення та відомості (Interactive Schedules)",
+      "shortTitle": "Відомості",
+      "group": "core",
+      "maxWeight": 1.4,
+      "skills": [
+        {
+          "id": "m5_s1",
+          "text": "Каталоги Елементів (Element Schedules): фільтрація за критеріями та виведення геометричних/атрибутивних полів",
+          "cvLabel": "Element Schedules: фільтрація та експорт даних елементів"
+        },
+        {
+          "id": "m5_s2",
+          "text": "Каталоги Компонентів (Component Schedules): підрахунок площ, шарів і чистих об'ємів матеріалів",
+          "cvLabel": "Component Schedules: підрахунок матеріалів та обсягів"
+        },
+        {
+          "id": "m5_s3",
+          "text": "Каталоги Покриттів (Surface Schedules): розрахунок площі оздоблення",
+          "cvLabel": "Surface Schedules: розрахунок оздоблення та покриттів"
+        },
+        {
+          "id": "m5_s4",
+          "text": "Двосторонній зв'язок: редагування геометрії та параметрів моделі безпосередньо через таблиці каталогу",
+          "cvLabel": "Bidirectional BIM: редагування моделі через Interactive Schedules"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m5_v1",
+          "question": "Яку функцію каталогів дозволяє використати вираз '{Property:Name}' у полі каталогу Archicad?",
+          "options": [
+            "Відфільтрувати елементи за значенням цієї властивості",
+            "Вивести значення кастомної або вбудованої Properties безпосередньо в колонці таблиці",
+            "Автоматично згрупувати елементи за цією властивістю",
+            "Відкрити вікно Менеджера Властивостей для редагування"
+          ],
+          "correctIndex": 1,
+          "explanation": "Синтаксис {Property:Name} у полі каталогу виводить значення відповідної Properties (кастомної або вбудованої) у стовпець відомості. Формули (expressions) можуть містити кілька таких посилань для розрахунків."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "title": "Суміжні розділи (MEP Designer та Інженерія)",
+      "shortTitle": "MEP Designer",
+      "group": "mep",
+      "maxWeight": 0.75,
+      "skills": [
+        {
+          "id": "m6_s1",
+          "text": "Прокладання та редагування трас інженерних мереж (MEP Routing): повітроводи, трубопроводи, лотки",
+          "cvLabel": "MEP Routing: прокладання трас повітроводів, трубопроводів та лотків"
+        },
+        {
+          "id": "m6_s2",
+          "text": "Редагування окремих сегментів, радіусів, ухилів та переходів у режимі редагування (Edit Mode)",
+          "cvLabel": "MEP Edit Mode: налаштування ухилів, радіусів та переходів"
+        },
+        {
+          "id": "m6_s3",
+          "text": "Параметризація портів підключення обладнання (MEP Connections) та створення MEP-об'єктів",
+          "cvLabel": "MEP Connections Ports та кастомні MEP-об'єкти"
+        },
+        {
+          "id": "m6_s4",
+          "text": "Перевірка якості MEP-моделі: перевірка колізій та розрахункові дані повітрообміну зон",
+          "cvLabel": "MEP Model QA: перевірка колізій та розрахунки повітрообміну"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m6_v1",
+          "question": "Яким методом у MEP Designer визначається ухил (slope) для трубопроводу або повітроводу?",
+          "options": [
+            "Автоматично, виходячи з налаштувань Building Material",
+            "Вручну у вікні Параметрів елемента (Element Settings) → вкладка MEP → поле Slope",
+            "Лише через зміну вертикальних координат початкового та кінцевого вузлів траси",
+            "Через налаштування MEP System у Менеджері MEP"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ухил трубопроводу задається в Element Settings вибраного сегмента MEP → вкладка General/MEP → поле Slope (або як % або градуси). Альтернативно — у режимі редагування через Pet Palette вузла."
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "title": "Взаємодія, аудит та OpenBIM",
+      "shortTitle": "OpenBIM",
+      "group": "mep",
+      "maxWeight": 0.75,
+      "skills": [
+        {
+          "id": "m7_s1",
+          "text": "Спільна робота (BIMcloud / Teamwork): резервування, керування ролями, надсилання змін",
+          "cvLabel": "BIMcloud Teamwork: резервування елементів, ролі та синхронізація"
+        },
+        {
+          "id": "m7_s2",
+          "text": "Імпорт та робота з хмарами точок (Point Clouds / BIMmTool)",
+          "cvLabel": "Point Cloud: імпорт та використання в BIM-проекті"
+        },
+        {
+          "id": "m7_s3",
+          "text": "Транслятори IFC: налаштування трансляції геометрії, шарів і властивостей для експорту/імпорту",
+          "cvLabel": "IFC Translators: точне налаштування геометрії, шарів та Properties"
+        },
+        {
+          "id": "m7_s4",
+          "text": "Центр взаємодії (Action Center) та аудит помилок моделі (Check Physical Model, Check Collisions)",
+          "cvLabel": "Action Center: аудит колізій та перевірка фізичної цілісності моделі"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m7_v1",
+          "question": "Під час роботи в Teamwork, яким є правильний порядок дій для резервування (Reserve) та надсилання змін (Send Changes)?",
+          "options": [
+            "Просто зберегти файл — Archicad автоматично синхронізує зміни",
+            "Команди Reserve → Редагування → Send Changes (меню Teamwork або панель інструментів Teamwork)",
+            "File → Publish → BIMcloud — це надсилає всі зміни одночасно",
+            "Зміни надсилаються лише при команді Save As і збереженні нової версії"
+          ],
+          "correctIndex": 1,
+          "explanation": "У Teamwork правильний workflow: Reserve (резервувати потрібні елементи/шари) → внести правки → Send Changes (надіслати зміни на BIMcloud). Прийняти зміни інших — командою Receive Changes."
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "number": 8,
+      "title": "GDL-програмування та розробка (Developer Level)",
+      "shortTitle": "GDL / API",
+      "group": "dev",
+      "maxWeight": 1.5,
+      "skills": [
+        {
+          "id": "m8_s1",
+          "text": "Базовий GDL: структура 2D- та 3D-скриптів, команди трансформацій (ADD, ROTX, PRISM_, POLY2_)",
+          "cvLabel": "GDL 2D/3D скриптинг: ADD, ROTX, PRISM_, POLY2_"
+        },
+        {
+          "id": "m8_s2",
+          "text": "Скрипти Параметрів (Parameter Script) та Власного Інтерфейсу (UI Script) для розробки інтерфейсу об'єкта",
+          "cvLabel": "GDL Parameter Script та UI Script: розробка параметричних об'єктів"
+        },
+        {
+          "id": "m8_s3",
+          "text": "Робота зі зв'язками GDL з Master Script та Property Script",
+          "cvLabel": "GDL Master Script та Property Script: зв'язки між скриптами"
+        },
+        {
+          "id": "m8_s4",
+          "text": "Автоматизація через Archicad Python API / JSON API: написання скриптів пакетної обробки",
+          "cvLabel": "Archicad Python/JSON API: автоматизація та пакетна обробка"
+        },
+        {
+          "id": "m8_s5",
+          "text": "Розробка C++ Add-On через Archicad API DevKit",
+          "cvLabel": "Archicad C++ API Add-On розробка"
+        }
+      ],
+      "verification": [
+        {
+          "id": "m8_v1",
+          "question": "Яка команда GDL використовується для побудови параметричного 3D-призматичного тіла (видавлення полігона)?",
+          "options": [
+            "RECT_ з параметрами ширини та висоти",
+            "EXTRUDE з вектором видавлення",
+            "PRISM_ з кількістю вершин, висотою та координатами полігона",
+            "TUBE_ з координатами осьової лінії"
+          ],
+          "correctIndex": 2,
+          "explanation": "PRISM_ n, h, x1,y1,s1, x2,y2,s2 ... — це базова GDL команда для видавлення довільного полігона з n вершин на висоту h. Вона є основою більшості параметричних 3D об'єктів."
+        }
+      ]
+    }
+  ]
+}
