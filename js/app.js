@@ -126,14 +126,18 @@ function updateNavigator(state) {
     list.appendChild(empty);
   }
 
-  // Progress bar
+  // Progress bar (desktop + mobile)
   const totalSkills = MODULES.reduce((s, m) => s + m.skills.length, 0);
   const answeredSkills = Object.keys(state.answers).length;
   const pct = totalSkills > 0 ? Math.round((answeredSkills / totalSkills) * 100) : 0;
   const bar = document.getElementById('nav-progress-bar');
   const barLabel = document.getElementById('nav-progress-label');
+  const mobileBar = document.getElementById('mobile-progress-bar');
+  const mobileLabel = document.getElementById('mobile-progress-label');
   if (bar) bar.style.width = pct + '%';
   if (barLabel) barLabel.textContent = `${answeredSkills} / ${totalSkills} навичок`;
+  if (mobileBar) mobileBar.style.width = pct + '%';
+  if (mobileLabel) mobileLabel.textContent = `Прогрес: ${answeredSkills} / ${totalSkills} навичок`;
 }
 
 // ─── Rail Active ──────────────────────────────────────────────────────────────

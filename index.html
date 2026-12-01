@@ -68,12 +68,8 @@
 
   <!-- ══════ LEVEL 2: Navigator Sidebar ════════════════════════════════════ -->
   <aside class="navigator" aria-label="Навігатор модулів">
-    <div class="nav-window-bar">
-      <div class="window-dots" aria-hidden="true">
-        <span class="window-dot d1"></span>
-        <span class="window-dot d2"></span>
-        <span class="window-dot d3"></span>
-      </div>
+    <div class="nav-top-status">
+      <span class="nav-brand-tag">ARCHICAD</span>
       <span class="offline-pill">Offline Ready</span>
     </div>
 
@@ -165,6 +161,8 @@
               <option value="Archicad 26">Archicad 26</option>
               <option value="Archicad 27" selected>Archicad 27</option>
               <option value="Archicad 28">Archicad 28</option>
+              <option value="Archicad 29">Archicad 29</option>
+              <option value="Archicad 30">Archicad 30</option>
               <option value="Archicad (інша версія)">Інша версія</option>
             </select>
           </div>
@@ -193,6 +191,13 @@
 
       <div class="canvas-body">
         <div class="mobile-module-bar" id="mobile-module-bar">
+          <div class="mobile-progress-row">
+            <span class="mobile-progress-title" id="mobile-progress-label">0 / 33 навичок</span>
+            <span class="offline-pill">Offline Ready</span>
+          </div>
+          <div class="nav-progress-bar-wrap" style="margin-bottom:10px">
+            <div class="nav-progress-bar" id="mobile-progress-bar" style="width:0%"></div>
+          </div>
           <select class="form-input form-select w-full" id="mobile-module-select" aria-label="Вибір модуля"></select>
         </div>
 

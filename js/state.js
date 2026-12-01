@@ -1,6 +1,6 @@
 // ─── state.js — State Management & localStorage ─────────────────────────────
 
-const STATE_KEY = 'archicad_assessment_v1';
+const STATE_KEY = 'archicad_assessment_v1_1';
 
 const defaultState = () => ({
   userName: '',
